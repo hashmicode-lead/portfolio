@@ -640,6 +640,11 @@
   </div>
 </div>
 
+<!-- floating buy me a coffee icon -->
+<button class="bmc-fab" type="button" id="bmc-fab" aria-label="Buy Me a Coffee" title="Buy Me a Coffee">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-bmc"></use></svg>
+</button>
+
 <!-- floating buy me a coffee pop-up -->
 <aside class="bmc-toast" id="bmc-toast" aria-label="Support Abdul Rahman Hashmi" hidden>
   <div class="bmc-toast-icon" aria-hidden="true">
@@ -1188,6 +1193,7 @@
   const bmcModal = document.getElementById("bmc-modal");
   const bmcCloseBtn = document.getElementById("bmc-close");
   const bmcNavBtn = document.getElementById("nav-bmc-btn");
+  const bmcFabBtn = document.getElementById("bmc-fab");
   const bmcToast = document.getElementById("bmc-toast");
   const bmcToastOpen = document.getElementById("bmc-toast-open");
   const bmcToastDismiss = document.getElementById("bmc-toast-dismiss");
@@ -1211,6 +1217,7 @@
   }
 
   if (bmcNavBtn) bmcNavBtn.addEventListener("click", openBmcModal);
+  if (bmcFabBtn) bmcFabBtn.addEventListener("click", openBmcModal);
   if (bmcToastOpen) bmcToastOpen.addEventListener("click", openBmcModal);
 
   if (bmcModal) {
