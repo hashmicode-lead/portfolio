@@ -67,10 +67,6 @@
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-linkedin"></use></svg>
       <span>LinkedIn</span>
     </a>
-    <button class="nav-gh nav-bmc" type="button" id="nav-bmc-btn" aria-label="Buy Me a Coffee">
-      <svg class="bmc-logo" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-bmc"></use></svg>
-      <span>Buy Me a Coffee</span>
-    </button>
   </div>
 </header>
 
@@ -1192,7 +1188,6 @@
   // buy me a coffee modal & floating pop-up
   const bmcModal = document.getElementById("bmc-modal");
   const bmcCloseBtn = document.getElementById("bmc-close");
-  const bmcNavBtn = document.getElementById("nav-bmc-btn");
   const bmcFabBtn = document.getElementById("bmc-fab");
   const bmcToast = document.getElementById("bmc-toast");
   const bmcToastOpen = document.getElementById("bmc-toast-open");
@@ -1216,7 +1211,6 @@
     if (bmcLastFocus && bmcLastFocus.focus) bmcLastFocus.focus({ preventScroll: true });
   }
 
-  if (bmcNavBtn) bmcNavBtn.addEventListener("click", openBmcModal);
   if (bmcFabBtn) bmcFabBtn.addEventListener("click", openBmcModal);
   if (bmcToastOpen) bmcToastOpen.addEventListener("click", openBmcModal);
 

@@ -163,23 +163,6 @@ a { color: inherit; }
 
 .nav-gh:hover { color: var(--ink); border-color: var(--ink); }
 
-.nav-bmc {
-  cursor: pointer;
-  background: transparent;
-  font-family: inherit;
-}
-
-.nav-bmc .bmc-logo {
-  width: 17px;
-  height: 17px;
-  fill: initial;
-}
-
-.nav-bmc:hover {
-  border-color: #d4b200;
-  background: rgba(255, 221, 0, 0.14);
-}
-
 /* ============ hero ============ */
 .hero {
   position: relative;
